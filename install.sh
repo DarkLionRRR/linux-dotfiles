@@ -74,7 +74,7 @@ declare -A configs=(
     [".gitconfig"]="git/gitconfig"
     ["gitwork.inc"]="git/gitwork.inc"
     [".inputrc"]="readline/inputrc"
-    [".bashrc"]="bash/bashrc.bash"
+    # [".bashrc"]="bash/bashrc.bash"
     [".config/tmux"]="tmux/"
     [".ripgreprc"]="ripgrep/ripgreprc"
     [".config/fastfetch"]="fastfetch/"
@@ -126,13 +126,13 @@ install_rs "$tmp_dir"
 rm -rf "$tmp_dir"
 
 # reload mako
-print_log "INFO" "Reload $(bold "mako")..."
-if command -v makoctl >/dev/null 2>&1; then
-    makoctl reload
-    print_log "SUCCESS" "Mako realoaded."
-else
-    print_log "WARN" "$(bold "makoctl") no available!"
-fi
+# print_log "INFO" "Reload $(bold "mako")..."
+# if command -v makoctl >/dev/null 2>&1; then
+#     makoctl reload
+#     print_log "SUCCESS" "Mako realoaded."
+# else
+#     print_log "WARN" "$(bold "makoctl") no available!"
+# fi
 
 # create .env
 if [[ ! -f "$SCRIPT_DIR/.env" ]]; then
